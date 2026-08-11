@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Humbe pagina</title>
+
+    <link rel="stylesheet" href="menu.css">
+    <link rel="stylesheet" href="estilocarruseles.css">
+    <link rel="stylesheet" href="estilosfooter.css">
+    <link rel="stylesheet" href="estiloscards.css">
+</head>
+
+
+<body>
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mi página</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <link rel="stylesheet" href="estilocarruseles.css">
+
+    <link rel="stylesheet" href="cards.css">
+
+    <link rel="stylesheet" href="estilosfooter.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+</head>
+
+
+<body>
+
+
+
+    <nav class="dropdownmenu">
+        <ul>
+            <li><a href="#">Inicio</a></li>
+
+            <li><a href="#">Servicios</a>
+                <ul id="submenu">
+                    <li><a href="#">Marketing</a></li>
+                    <li><a href="#">Social Media</a></li>
+                    <li><a href="#">Diseño Web</a></li>
+                </ul>
+            </li>
+
+            <li><a href="#">Contáctanos</a></li>
+        </ul>
+    </nav>
+
+
+
+
+
+     <section class="hero-slider">
+
+        <div class="slider-wrapper">
+
+            <div class="slide">
+                <img src="humbesito3.png" class="slide-image">
+                <div class="slide-content">
+                    <h2>BIENVENIDOS AL CIELO</h2>
+                    <p>Dueño del cielo tour</p>
+                </div>
+            </div>
+
+
+            <div class="slide">
+                <img src="humbesito2.png" class="slide-image">
+                <div class="slide-content">
+                    <h2>SE FELIZ AÚN QUE YO NO ESTE AHÍ</h2>
+                    <p>Carrusel</p>
+                </div>
+            </div>
+
+
+            <div class="slide">
+                <img src="humbesito1.png" class="slide-image">
+                <div class="slide-content">
+                    <h2>ME DORMÍ PARA EVITAR QUE TE PENSARA</h2>
+                    <p>Rem</p>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+
+
+
+    <head>
+    <title>Hello, World!</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+<section class="products-section">
+  <div class="cards-conteiner">
+    
+<article class="card">
+  <img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e1/22/99/e1229983-6e7d-050a-2489-7ba3fc8c34c1/644401845367.png/1200x1200bf-60.jpg" alt="" />
+  <div class="cards-content">
+    <div class="stars">
+      ★★★★★
+    </div>
+    <h3>Armagedon</h3>
+    <p>Contiene 10 temas, incluyendo exitos como kintsugi y 1960</p>
+    <span class="price">$1,500</span>
+    <button class="buy-btn">comprar Ahora</button>
+  </div>
+</article>
+
+<article class="card">
+  <img src="https://i.scdn.co/image/ab67706c0000da84a29115e46a1577fff176bdcb" alt="" />
+  <div class="cards-content">
+    <div class="stars">
+      ★★★★★
+    </div>
+    <h3>Escencia</h3>
+    <p>Album del 2023 constando de 11 canciones</p>
+    <span class="price">$1,500</span>
+    <button class="buy-btn">comprar Ahora</button>
+  </div>
+</article>
+
+
+<article class="card">
+  <img src="https://tse3.mm.bing.net/th/id/OIP.QyuZaXZ5H_axdRYWIC3VYwAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="" />
+  <div class="cards-content">
+    <div class="stars">
+      ★★★★★
+    </div>
+    <h3>Dueño del cielo</h3>
+    <p>El album mas nuevo de Humbe con 22 canciones </p>
+    <span class="price">$3,000</span>
+    <button class="buy-btn">comprar Ahora</button>
+  </div>
+</article>
+
+<article class="card">
+  <img src="https://akamai.sscdn.co/uploadfile/letras/albuns/3/8/8/1/01672841620.jpg" alt="" />
+  <div class="cards-content">
+    <div class="stars">
+      ★★★★★
+    </div>
+    <h3>Aurora</h3>
+    <p>Album del 2021 con 13 canciones</p>
+    <span class="price">$1,500</span>
+    <button class="buy-btn">comprar Ahora</button>
+  </div>
+</article>
+
+
+
+  </div>
+</section>
+  </body>
+</html>
+
+
+
+
+
+    <footer>
+
+        <div class="footer-conteiner">
+
+            <p>&copy; Yorch Derechos reservados</p>
+
+            <div class="social-icons">
+
+                <a href=""><i class="fab fa-facebook"></i></a>
+                <a href=""><i class="fab fa-twitter"></i></a>
+                <a href=""><i class="fab fa-instagram"></i></a>
+                <a href=""><i class="fab fa-linkedin-in"></i></a>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+</body>
+
+</html>
+
+
+</body>
+</html>
+</body>
+</html>
